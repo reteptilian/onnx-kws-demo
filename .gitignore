@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# speech models
+kws-zipformer-gigaspeech-3.3M-2024-01-01/
+
+# onnx examples
+python-api-examples/
+test_files/
